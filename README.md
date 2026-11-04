@@ -1,3 +1,5 @@
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 There are 5308 publically available Pi-Holes according to [Shodan.io](https://www.shodan.io/search?query=pi-hole). This article will demonstrate how bad of an idea this is.
 
 If you've spent any time over at [r/pihole](http://reddit.com/r/pihole), you'll know they always talk about not having publically available Pi-Holes. But, why? What's the harm?
