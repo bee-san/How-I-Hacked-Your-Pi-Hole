@@ -1,4 +1,4 @@
-[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://characterdictionary.tokyo/discord)
 
 There are 5308 publically available Pi-Holes according to [Shodan.io](https://www.shodan.io/search?query=pi-hole). This article will demonstrate how bad of an idea this is.
 
